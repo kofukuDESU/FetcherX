@@ -2,7 +2,7 @@ name: Fetch Configs
 permissions: write-all
 on:
   schedule:
-    - cron: '12 12 * * *'
+    - cron: '*/42 * * * *'
   workflow_dispatch:
 
 jobs:
