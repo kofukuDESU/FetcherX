@@ -23,7 +23,7 @@ URLS = [
     https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt,
     https://raw.githubusercontent.com/BlueKnightNet/blueknight_net-sub-link/refs/heads/blue-knight-net/BlueKnight.txt,
     https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt,
-    https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
+    https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix,
     https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt,
     https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt,
     https://openproxylist.com/v2ray/rawlist/text,
